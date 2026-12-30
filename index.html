@@ -82,6 +82,7 @@ main { display: grid; gap: 56px; min-width: 0; }
 .job h3 span { font-family: var(--body); font-weight: 400; color: var(--muted); font-size: 1rem; }
 .when { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .where { font-size: 0.88rem; color: var(--muted); margin-top: -4px; }
+.job-sum { margin: 2px 0 0; max-width: 68ch; color: var(--fg); }
 .job ul { margin: 4px 0 0; padding-left: 1.1em; display: grid; gap: 6px; max-width: 68ch; }
 .job li::marker { color: var(--accent); }
 
@@ -219,7 +220,7 @@ section[id] { scroll-margin-top: 24px; }
 
         <article class="job featured">
           <div class="job-head">
-            <h3>Microsoft <span>· Software Engineer</span></h3>
+            <h3>Microsoft <span>· Software Engineer II</span></h3>
             <span class="when"><span data-l="en">Mar 2024 – Present</span><span data-l="pt">mar 2024 – atual</span></span>
           </div>
           <div class="where">Azure Arc / Machine Configuration</div>
@@ -231,24 +232,26 @@ section[id] { scroll-margin-top: 24px; }
             <span>design</span><span>build</span><span>test</span><span>canary</span><span>production</span><span>monitor</span>
           </div>
           <ul data-l="en">
-            <li>Implemented large-scale changes across Azure Arc services impacting thousands of machines and customers, owning the full cycle from design through testing, canary rollout, and production monitoring. Built in C#, deployed via Azure DevOps, validated with KQL.</li>
-            <li>Developed and maintained the Arc agent written in C that runs on customer machines, shipping fixes and features that roll out safely across a large, heterogeneous fleet.</li>
-            <li>Built and maintained Azure DevOps CI/CD pipelines for staged, ring-based deployments, and owned monitors and alerts that detect regressions in production.</li>
-            <li>Served in the team's on-call rotation, triaging and mitigating live-site incidents and driving follow-up repair items.</li>
-            <li>Led security and compliance work across the team's two largest services, hardening rollout components and removing unused resources. Documented and shared best practices with an org of 100+ engineers for reuse.</li>
+            <li>Optimized and maintained the Machine Configuration agent, written in C, that runs on customer machines and serves 1.5 million users, shipping fixes and features that roll out safely across a large, heterogeneous fleet.</li>
+            <li>Implemented large-scale changes across Azure Arc services impacting thousands of machines and customers, owning the full cycle from design through unit and end-to-end testing, canary rollout, worldwide deployment and a month of production monitoring. Built in C#, deployed via Azure DevOps, validated with KQL.</li>
+            <li>Migrated the team's legacy deployment pipelines for telemetry, billing and packages/catalog to EV2 across multiple service types and regions, with zero customer disruption and about 95% fewer pipeline files.</li>
+            <li>Led security and compliance work across the team's two largest services, removing unused secrets and resources and hardening the components that orchestrate rollouts. Documented and shared best practices with an org of 100+ engineers for reuse.</li>
+            <li>Served as primary on-call engineer for multi-region incidents, using KQL to diagnose and mitigate customer impact fast, then shipping durable fixes (scripts, unit and end-to-end tests, scaled resources, new monitors) so the same problem does not happen twice.</li>
+            <li>Use AI coding tools inside a reviewed workflow: I study the code and plan the change, the AI implements it on a local branch, an area expert validates it, and the PR carries end-to-end evidence before a staged rollout.</li>
             <li>Presented design reviews and technical deep-dives to the team and broader org on a biweekly cadence, sharing architecture decisions and lessons learned to drive feedback and knowledge transfer.</li>
-            <li>Started on the team in Vancouver, Canada, and relocated to the Redmond headquarters in November 2025.</li>
+            <li>Started on the team in Vancouver, Canada, relocated to the Redmond headquarters in November 2025, and was promoted to Software Engineer II in September 2026.</li>
           </ul>
           <ul data-l="pt">
-            <li>Implementei mudanças em larga escala nos serviços do Azure Arc, impactando milhares de máquinas e clientes, sendo responsável pelo ciclo completo: design, testes, rollout canário e monitoramento em produção. Desenvolvido em C#, com deploy via Azure DevOps e validação com KQL.</li>
-            <li>Desenvolvi e mantive o agente do Arc escrito em C que roda nas máquinas dos clientes, entregando correções e funcionalidades com rollout seguro em uma frota grande e heterogênea.</li>
-            <li>Construí e mantive pipelines de CI/CD no Azure DevOps para deploys em etapas (rings), e fui responsável por monitores e alertas que detectam regressões em produção.</li>
-            <li>Participei da escala de on-call do time, fazendo triagem e mitigação de incidentes em produção e conduzindo os itens de correção posteriores.</li>
-            <li>Liderei o trabalho de segurança e compliance nos dois maiores serviços do time, reforçando componentes de rollout e removendo recursos não utilizados. Documentei e compartilhei boas práticas com uma organização de mais de 100 engenheiros.</li>
+            <li>Otimizei e mantive o agente do Machine Configuration, escrito em C, que roda nas máquinas dos clientes e atende 1,5 milhão de usuários, entregando correções e funcionalidades com rollout seguro em uma frota grande e heterogênea.</li>
+            <li>Implementei mudanças em larga escala nos serviços do Azure Arc, impactando milhares de máquinas e clientes, sendo responsável pelo ciclo completo: design, testes unitários e end-to-end, rollout canário, deploy mundial e um mês de monitoramento em produção. Desenvolvido em C#, com deploy via Azure DevOps e validação com KQL.</li>
+            <li>Migrei as pipelines de deploy legadas do time (telemetria, billing e packages/catálogo) para o EV2, em vários tipos de serviço e regiões, sem nenhum impacto para clientes e com cerca de 95% menos arquivos de pipeline.</li>
+            <li>Liderei o trabalho de segurança e compliance nos dois maiores serviços do time, removendo segredos e recursos não utilizados e reforçando os componentes que orquestram os rollouts. Documentei e compartilhei boas práticas com uma organização de mais de 100 engenheiros.</li>
+            <li>Atuei como engenheiro on-call principal em incidentes multirregião, usando KQL para diagnosticar e mitigar rápido o impacto nos clientes, e depois entregando correções definitivas (scripts, testes unitários e end-to-end, escala de recursos, novos monitores) para o problema não se repetir.</li>
+            <li>Uso ferramentas de IA para código dentro de um fluxo revisado: estudo o código e planejo a mudança, a IA implementa numa branch local, um especialista da área valida e o PR leva evidências end-to-end antes do rollout em etapas.</li>
             <li>Apresentei design reviews e deep-dives técnicos para o time e a organização a cada duas semanas, compartilhando decisões de arquitetura e lições aprendidas.</li>
-            <li>Comecei no time em Vancouver, Canadá, e me mudei para a sede em Redmond em novembro de 2025.</li>
+            <li>Comecei no time em Vancouver, Canadá, me mudei para a sede em Redmond em novembro de 2025 e fui promovido a Software Engineer II em setembro de 2026.</li>
           </ul>
-          <div class="tags"><span class="tag">C</span><span class="tag">C#</span><span class="tag">Azure DevOps</span><span class="tag">KQL</span><span class="tag">Monitoring</span><span class="tag">On-call</span></div>
+          <div class="tags"><span class="tag">C</span><span class="tag">C#</span><span class="tag">Azure DevOps</span><span class="tag">EV2</span><span class="tag">KQL</span><span class="tag">Geneva Actions</span><span class="tag">Azure Policy</span><span class="tag">YAML</span><span class="tag">On-call</span></div>
         </article>
 
         <article class="job">
@@ -267,6 +270,7 @@ section[id] { scroll-margin-top: 24px; }
             <li>Desenvolvi, implementei e mantive planos de teste e testes unitários e end-to-end para os produtos.</li>
             <li>Trabalhei diretamente com o design de produto e o cliente para levantar requisitos e esclarecer detalhes técnicos ambíguos dos projetos.</li>
           </ul>
+          <div class="tags"><span class="tag">React</span><span class="tag">Java</span><span class="tag">Testing</span></div>
         </article>
 
         <article class="job">
@@ -274,17 +278,26 @@ section[id] { scroll-margin-top: 24px; }
             <h3>Carnegie Mellon University <span>· Software Engineer Intern</span></h3>
             <span class="when"><span data-l="en">Jan 2020 – Nov 2020</span><span data-l="pt">jan 2020 – nov 2020</span></span>
           </div>
-          <div class="where">Pittsburgh, PA · USA</div>
+          <div class="where">Human-Computer Interaction Institute · Pittsburgh, PA · USA</div>
+          <p class="job-sum" data-l="en">Research internship with Prof. Bruce McLaren's group, on a Unity VR simulator that trains students to operate a metal powder-bed 3D printer before they touch the real machine. I took a leave from USP for the 11-month project and started with no Unity experience.</p>
+          <p class="job-sum" data-l="pt">Estágio de pesquisa no grupo do Prof. Bruce McLaren, num simulador de VR em Unity que treina alunos a operar uma impressora 3D de metal (fusão de pó) antes de usarem a máquina real. Tranquei a USP para o projeto de 11 meses e comecei sem nenhuma experiência em Unity.</p>
           <ul data-l="en">
+            <li>Generalized the simulator from one hard-coded machine into a client-server architecture: 3D models, sprites, colors, camera setup and part movements load from a server at runtime, so new machines and parts can be added remotely, much like downloading a new aircraft in a flight simulator.</li>
+            <li>Defined the server schema for machine assets and behaviors, with coordinate data driving moving parts such as the recoater arm, and built runtime asset loading in Unity (C#) alongside .NET and JavaScript services.</li>
             <li>Designed and implemented the architecture and framework for deploying and activating new machines on-demand for student virtual reality assignments. Served 100 students a semester.</li>
             <li>Improved and optimized the framework to create and upload tutorials for non-technical staff. Deployment time decreased from 2 weeks to a few hours.</li>
             <li>Refactored legacy framework of tutorial system to extract common modules used in production VR headsets and other school machines.</li>
+            <li>The work led to a research paper.</li>
           </ul>
           <ul data-l="pt">
+            <li>Generalizei o simulador, que tinha uma única máquina fixa no código, para uma arquitetura cliente-servidor: modelos 3D, sprites, cores, posição da câmera e movimentos das peças carregam de um servidor em tempo de execução, então novas máquinas e peças podem ser adicionadas de forma remota, como baixar um avião novo num simulador de voo.</li>
+            <li>Defini o schema do servidor para os assets e comportamentos das máquinas, com coordenadas controlando as peças móveis, como o braço recoater, e implementei o carregamento de assets em runtime no Unity (C#), junto com serviços em .NET e JavaScript.</li>
             <li>Projetei e implementei a arquitetura e o framework para provisionar e ativar novas máquinas sob demanda para trabalhos de realidade virtual dos alunos. Atendeu 100 alunos por semestre.</li>
             <li>Melhorei e otimizei o framework de criação e upload de tutoriais para a equipe não técnica. O tempo de deploy caiu de 2 semanas para poucas horas.</li>
             <li>Refatorei o framework legado do sistema de tutoriais para extrair módulos comuns usados nos headsets de VR em produção e em outras máquinas da universidade.</li>
+            <li>O trabalho resultou em um artigo científico.</li>
           </ul>
+          <div class="tags"><span class="tag">Unity</span><span class="tag">C#</span><span class="tag">VR</span><span class="tag">.NET</span><span class="tag">JavaScript</span><span class="tag">Client-server</span></div>
         </article>
 
         <article class="job">
@@ -358,8 +371,8 @@ section[id] { scroll-margin-top: 24px; }
         <h2 class="eyebrow"><span data-l="en">Skills</span><span data-l="pt">Habilidades</span></h2>
         <dl class="skills">
           <div><dt><span data-l="en">Programming</span><span data-l="pt">Programação</span></dt><dd>C, C#, Python, Java, JavaScript, SQL, KQL</dd></div>
-          <div><dt>Cloud &amp; Ops</dt><dd><span data-l="en">Azure, Azure Arc, Azure DevOps pipelines, monitoring and alerting, on-call</span><span data-l="pt">Azure, Azure Arc, pipelines no Azure DevOps, monitoramento e alertas, on-call</span></dd></div>
-          <div><dt><span data-l="en">Other tools</span><span data-l="pt">Outras ferramentas</span></dt><dd>Git, Unix, Node.js, Django, Unity3D, JupyterLab, HTML/CSS</dd></div>
+          <div><dt>Cloud &amp; Ops</dt><dd><span data-l="en">Azure, Azure Arc, Azure Policy / Machine Configuration, Azure DevOps and EV2 pipelines, Geneva Actions, YAML, monitoring and alerting, on-call</span><span data-l="pt">Azure, Azure Arc, Azure Policy / Machine Configuration, pipelines no Azure DevOps e EV2, Geneva Actions, YAML, monitoramento e alertas, on-call</span></dd></div>
+          <div><dt><span data-l="en">Other tools</span><span data-l="pt">Outras ferramentas</span></dt><dd>Git, Unix, Unity3D, VR, .NET, Node.js, React, Django, JupyterLab, HTML/CSS, AI coding tools</dd></div>
           <div><dt><span data-l="en">Languages</span><span data-l="pt">Idiomas</span></dt><dd><span data-l="en">Portuguese (native), English (fluent), Spanish (advanced), Japanese (learning)</span><span data-l="pt">Português (nativo), inglês (fluente), espanhol (avançado), japonês (estudando)</span></dd></div>
         </dl>
       </div>
@@ -426,7 +439,7 @@ section[id] { scroll-margin-top: 24px; }
 
     </div>
 
-    <footer><span data-l="en">Last updated: <time datetime="2026-11-19">Nov 19, 2026</time></span><span data-l="pt">Última atualização: <time datetime="2026-11-19">19 de novembro de 2026</time></span> · © 2026 Matheus Barbosa · Seattle, WA</footer>
+    <footer><span data-l="en">Last updated: <time datetime="2026-12-29">Dec 29, 2026</time></span><span data-l="pt">Última atualização: <time datetime="2026-12-29">29 de dezembro de 2026</time></span> · © 2026 Matheus Barbosa · Seattle, WA</footer>
   </main>
 </div>
 
